@@ -2,7 +2,7 @@
 
 # InputActions configuration
 
-Last updated November 10, 2026.
+Last updated December 02, 2026.
 
 ## Global
 
@@ -10,7 +10,7 @@ Last updated November 10, 2026.
 
 | Trigger | Action | Note |
 |---|---|---|
-| 3-finger swipe either direction (left/right) | on begin: Hold Alt, Tab; every -75: Shift+Tab; every +75: Tab; on end or cancel: Release Alt | Open app switcher |
+| 3-finger swipe either direction (left/right) (disabled) | on begin: Hold Alt, Tab; every -75: Shift+Tab; every +75: Tab; on end or cancel: Release Alt | Open app switcher |
 
 ## Games
 

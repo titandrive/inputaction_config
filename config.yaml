@@ -351,30 +351,6 @@ keyboard:
 touchpad:
   gestures:
 
-  # Global
-  # --------------------------------------------------------------------------
-  # Note: Open app switcher
-  - id: global_window_switcher
-    type: swipe
-    fingers: 3
-    direction: left_right
-    block_events: true
-    actions:
-    - 'on': begin
-      input:
-      - keyboard: [+leftalt, tab]
-    - 'on': update
-      interval: -75
-      input:
-      - keyboard: [leftshift+tab]
-    - 'on': update
-      interval: 75
-      input:
-      - keyboard: [tab]
-    - 'on': end_cancel
-      input:
-      - keyboard: [-leftalt]
-
   # Firefox
   # --------------------------------------------------------------------------
   # Note: Previous Tab
@@ -485,6 +461,31 @@ touchpad:
     - 'on': end
       input:
       - keyboard: [leftctrl+leftshift+w]
+
+  # Disabled in Actuator (commented out; turn back on from its right-click menu)
+  # actuator:disabled touchpad
+  # # Note: Open app switcher
+  # - id: global_window_switcher
+  #   type: swipe
+  #   fingers: 3
+  #   direction: left_right
+  #   block_events: true
+  #   actions:
+  #   - 'on': begin
+  #     input:
+  #     - keyboard: [+leftalt, tab]
+  #   - 'on': update
+  #     interval: -75
+  #     input:
+  #     - keyboard: [leftshift+tab]
+  #   - 'on': update
+  #     interval: 75
+  #     input:
+  #     - keyboard: [tab]
+  #   - 'on': end_cancel
+  #     input:
+  #     - keyboard: [-leftalt]
+  # actuator:end
 
 # ============================================================================
 # TOUCHSCREEN
