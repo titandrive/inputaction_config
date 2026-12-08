@@ -356,7 +356,7 @@ touchpad:
   # Note: Previous Tab
   - id: firefox_tabs_up
     type: swipe
-    fingers: 3
+    fingers: 4
     direction: up
     conditions:
     - $window_class == firefox
@@ -368,7 +368,7 @@ touchpad:
   # Note: Next Tab
   - id: firefox_tabs_down
     type: swipe
-    fingers: 3
+    fingers: 4
     direction: down
     conditions:
     - $window_class == firefox

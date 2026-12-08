@@ -2,7 +2,7 @@
 
 # InputActions configuration
 
-Last updated December 02, 2026.
+Last updated December 08, 2026.
 
 ## Global
 
@@ -53,8 +53,8 @@ Last updated December 02, 2026.
 
 | Trigger | Action | Note |
 |---|---|---|
-| 3-finger swipe up | Ctrl+Shift+Tab | Previous Tab |
-| 3-finger swipe down | Ctrl+Tab | Next Tab |
+| 4-finger swipe up | Ctrl+Shift+Tab | Previous Tab |
+| 4-finger swipe down | Ctrl+Tab | Next Tab |
 | 5-finger click | Ctrl+W | Close tab |
 
 **Touchscreen**
