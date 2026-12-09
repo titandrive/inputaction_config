@@ -393,7 +393,7 @@ touchpad:
   # Note: Previous Tab
   - id: md_obsidian_obsidian_tabs_up
     type: swipe
-    fingers: 3
+    fingers: 4
     direction: up
     conditions:
     - $window_class matches (?i)^md\.obsidian\.Obsidian$
@@ -405,7 +405,7 @@ touchpad:
   # Note: Next Tab
   - id: md_obsidian_obsidian_tabs_down
     type: swipe
-    fingers: 3
+    fingers: 4
     direction: down
     conditions:
     - $window_class matches (?i)^md\.obsidian\.Obsidian$
