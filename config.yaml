@@ -430,7 +430,7 @@ touchpad:
   # Note: Previous Tab
   - id: org_kde_konsole_tabs_up
     type: swipe
-    fingers: 3
+    fingers: 4
     direction: up
     conditions:
     - $window_class == org.kde.konsole
@@ -442,7 +442,7 @@ touchpad:
   # Note: Next Tab
   - id: org_kde_konsole_tabs_down
     type: swipe
-    fingers: 3
+    fingers: 4
     direction: down
     conditions:
     - $window_class == org.kde.konsole
